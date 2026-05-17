@@ -1,0 +1,6 @@
+include *.md
+include *.yml
+include *.yaml
+include LICENSE
+include .env.example
+recursive-include llm_scanner/payloads *.jsonl

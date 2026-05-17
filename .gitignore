@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.whl
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+
+# Test & coverage
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Output
+scan_results/
+*.log
+
+# Database (auto-generated, contains scan data)
+llm_scanner.db
+llm_scanner.db-shm
+llm_scanner.db-wal
+
+# Frontend
+frontend/dist/
+frontend/node_modules/
+
+# Local tooling
+.claude/

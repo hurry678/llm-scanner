@@ -1,0 +1,14 @@
+version: "3.8"
+
+services:
+  llm-scanner:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - OPENAI_API_KEY=${OPENAI_API_KEY:-}
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
+      - LLM_SCANNER_JUDGE_MODEL=gpt-4o-mini
+    volumes:
+      - ./scan_results:/app/scan_results
+      - ./scan_config.yaml:/app/scan_config.yaml:ro
